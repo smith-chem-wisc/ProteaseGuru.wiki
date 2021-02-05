@@ -4,7 +4,7 @@
 
 ## Your Pre-Run Summary
 Here you will find a summary of all the necessary information for your in silico digestion such as:
-* databases being digested
+* Databases being digested
 * Proteases being used
 * Digestion parameters selected
 

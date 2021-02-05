@@ -1,6 +1,8 @@
 # ProteaseGuru: Free, Open-Source _In Silico_ Digestion
 Welcome to the ProteaseGuru wiki!
 
+![](https://user-images.githubusercontent.com/30324061/107076686-61a4e180-67b1-11eb-951e-c236d620da10.jpg)
+
 ProteaseGuru is a _in silico_ digestion tool to aid in bottom-up experimental planning. ProteaseGuru accepts 1+ protein databases ( .xml or .fasta) as input, and allows users to set digestion conditions and compare proteases. ProteaseGuru is designed to help users determine which protease or combination of proteases would yield the best experimental results.
 
 ProteaseGuru provides:

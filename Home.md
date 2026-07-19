@@ -12,6 +12,11 @@ ProteaseGuru provides:
 * Histograms of whole proteome proteolytic digests for the direct comparison of proteases.
 * Protein sequence coverage maps for visualization of the _in silico_ digestion of specific proteins of interest.
 
+## New here? Start with Getting Started
+The **[[Getting Started|Getting-Started]]** page walks you from downloading the app to
+running your first *in silico* digestion in a few steps. The other pages document each
+window in detail.
+
 ## What is a Wiki?
 ProteaseGuru's Wiki is a resource available to you to help explain the inner working of the tool. The documentation of the Wiki will gradually expand as does ProteaseGuru. Additionally, feel free to browse the codebase itself if you are familiar with C#!
 
